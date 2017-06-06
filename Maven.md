@@ -50,10 +50,13 @@ $ mvn install
 </pre>
 
 
-* **Test** : supprime le repertoire target/ .
+
+
+### Test
+
 ```sh
 $ mvn -Dmaven.test.skip=true
-```
+ ```
 Skip les tests (sans les compiler)
 
 <pre>
