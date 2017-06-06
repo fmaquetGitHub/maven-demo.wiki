@@ -25,6 +25,7 @@ Utilisation du plugin _maven-clean-plugin:2.5_ du goal _clean_
 
 
 * **compile** : compile les sources du projet.
+(utilisation du plugin _compiler_ du goal _compile_ )
 ```sh
 $ mvn compile
 ...
@@ -32,8 +33,6 @@ $ mvn compile
 [INFO] --- maven-compiler-plugin:3.1:compile (default-compile) @ maven-demo ---
 [INFO] Compiling 1 source file to /home/frederic/boulot/maven-demo/target/classes
 ```
-utilisation du plugin _compiler_ du goal _compile_ 
-
 
 * **package** : assemble le code compilé en un livrable (archives Jar, War, Ear...)
 ```sh
