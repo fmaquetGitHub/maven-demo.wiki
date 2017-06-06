@@ -23,15 +23,18 @@ http://maven-guide-fr.erwan-alliaume.com/maven-guide-fr/site/reference/lifecycle
 [INFO] Deleting /home/frederic/boulot/maven-demo/target
 ```
 
+
+
+
+
 * **compile** : compile les sources du projet.
 (utilisation du plugin _compiler_ du goal _compile_ )
 ```sh
 $ mvn compile
-...
+
 [INFO]
-[INFO] --- maven-compiler-plugin:3.1:compile (default-compile) @ maven-demo ---
+[INFO] --- **maven-compiler-plugin:3.1**:compile (default-compile) @ maven-demo ---
 [INFO] Compiling 1 source file to /home/frederic/boulot/maven-demo/target/classes
-```
 
 * **package** : assemble le code compilé en un livrable (archives Jar, War, Ear...)
 ```sh
