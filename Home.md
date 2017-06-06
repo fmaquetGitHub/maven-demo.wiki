@@ -16,10 +16,15 @@ mvn clean install
 
 http://maven-guide-fr.erwan-alliaume.com/maven-guide-fr/site/reference/lifecycle.html#lifecycle-sect-clean
 
+<pre>
 [INFO] ...<br />
 [INFO] --- **maven-clean-plugin:2.5:clean** (default-clean) @ maven-demo --- <br />
 [INFO] Deleting /home/frederic/boulot/maven-demo/target <br />
 [INFO] ...<br />
+</pre>
+
+
+
 
 * **compile** : compile les sources du projet.
 (utilisation du plugin _compiler_ du goal _compile_ )
