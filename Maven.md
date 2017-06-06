@@ -48,3 +48,17 @@ $ mvn install
 [INFO] Installing /home/frederic/boulot/maven-demo/pom.xml to /home/frederic/.m2/repository/com/norsys/main/maven-demo/1.0-SNAPSHOT/maven-demo-1.0-SNAPSHOT.pom
 [INFO] ...
 </pre>
+
+
+* **Test** : supprime le repertoire target/ .
+```sh
+$ mvn -Dmaven.test.skip=true
+```
+Skip les tests (sans les compiler)
+
+<pre>
+[INFO] 
+[INFO] --- <b>maven-compiler-plugin:3.1:testCompile<b> (default-testCompile) @ maven-demo ---
+[INFO] Not compiling test sources
+[INFO] 
+<pre>
