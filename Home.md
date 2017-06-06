@@ -21,8 +21,6 @@ mvn clean install
 [INFO] --- maven-clean-plugin:2.5:clean (default-clean) @ maven-demo ---
 [INFO] Deleting /home/frederic/boulot/maven-demo/target
 ```
-Utilisation du plugin _maven-clean-plugin:2.5_ du goal _clean_
-
 
 * **compile** : compile les sources du projet.
 (utilisation du plugin _compiler_ du goal _compile_ )
@@ -44,6 +42,7 @@ $ mvn compile
 
 * **install** : Installe le package en local (dans le m2) sur la machine pour pouvoir être réutilisé comme dépendance.
 ```sh
+...
 [INFO] --- maven-install-plugin:2.4:install (default-install) @ maven-demo ---
 [INFO] Installing /home/frederic/boulot/maven-demo/target/maven-demo-1.0-SNAPSHOT.jar to /home/frederic/.m2/repository/com/norsys/main/maven-demo/1.0-SNAPSHOT/maven-demo-1.0-SNAPSHOT.jar
 [INFO] Installing /home/frederic/boulot/maven-demo/pom.xml to /home/frederic/.m2/repository/com/norsys/main/maven-demo/1.0-SNAPSHOT/maven-demo-1.0-SNAPSHOT.pom
