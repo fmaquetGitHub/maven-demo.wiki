@@ -1,5 +1,5 @@
 
-*1.  **clean** : supprime le repertoire target/ .
+1.  **clean** : supprime le repertoire target/ .
 ```sh
 $ mvn clean
 ```
@@ -12,7 +12,7 @@ $ mvn clean
 
 
 
-*2. **compile** : compile les sources du projet.
+2. **compile** : compile les sources du projet.
 (utilisation du plugin _compiler_ du goal _compile_ )
 
 ```sh
@@ -25,20 +25,34 @@ $ mvn compile
 [INFO] ...
 </pre>
 
+3.** test** : Lance les tests unitaires
+```sh
+$ mvn test
+```
+<pre>
+[INFO] --- <b>maven-compiler-plugin:3.1:testCompile</b> (default-testCompile) @ maven-demo ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 1 source file to ..../target/test-classes
+[INFO] 
+[INFO] --- <b>maven-surefire-plugin:2.12.4:test</b> (default-test) @ maven-demo ---
+[INFO] Surefire report directory: ..../target/surefire-reports
+</pre>
 
-*3. **package** : assemble le code compilé en un livrable (archives Jar, War, Ear...)
+
+
+4. **package** : assemble le code compilé en un livrable (archives Jar, War, Ear...)
 ```sh
 $ mvn package
 ```
 <pre>
 <small>[INFO] ...
 [INFO] --- <b>maven-jar-plugin:2.4:jar</b> (default-jar) @ maven-demo ---
-[INFO] Building jar: /home/frederic/boulot/maven-demo/target/maven-demo-1.0-SNAPSHOT.jar
+[INFO] Building jar: .../target/maven-demo-1.0-SNAPSHOT.jar
 [INFO] ...
 </small>
 </pre>
 
-* **install** : Installe le package en local (dans le m2) sur la machine pour pouvoir être réutilisé comme dépendance.
+5. **install** : Installe le package en local (dans le m2) sur la machine pour pouvoir être réutilisé comme dépendance.
 ```sh
 $ mvn install
 ```
