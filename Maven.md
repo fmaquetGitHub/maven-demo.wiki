@@ -6,7 +6,7 @@ $ mvn clean
 <pre>
 [INFO] ...
 [INFO] --- <b>maven-clean-plugin:2.5:clean</b> (default-clean) @ maven-demo ---
-[INFO] Deleting /home/frederic/boulot/maven-demo/target
+[INFO] Deleting .../target
 [INFO] ...
 </pre>
 
@@ -19,7 +19,7 @@ $ mvn compile
 <pre>
 [INFO] ...
 [INFO] --- <b>maven-compiler-plugin:3.1:compile</b> (default-compile) @ maven-demo ---
-[INFO] Compiling 1 source file to /home/frederic/boulot/maven-demo/target/classes
+[INFO] Compiling 1 source file to .../target/classes
 [INFO] ...
 </pre>
 
@@ -57,8 +57,8 @@ $ mvn install
 <pre>
 [INFO] ...
 [INFO] --- <b>maven-install-plugin:2.4:install</b> (default-install) @ maven-demo ---
-[INFO] Installing /home/frederic/boulot/maven-demo/target/maven-demo-1.0-SNAPSHOT.jar to /home/frederic/.m2/repository/com/norsys/main/maven-demo/1.0-SNAPSHOT/maven-demo-1.0-SNAPSHOT.jar
-[INFO] Installing /home/frederic/boulot/maven-demo/pom.xml to /home/frederic/.m2/repository/com/norsys/main/maven-demo/1.0-SNAPSHOT/maven-demo-1.0-SNAPSHOT.pom
+[INFO] Installing .../target/maven-demo-1.0-SNAPSHOT.jar to .../.m2/repository/com/norsys/main/maven-demo/1.0-SNAPSHOT/maven-demo-1.0-SNAPSHOT.jar
+[INFO] Installing .../maven-demo/pom.xml to .../.m2/repository/com/norsys/main/maven-demo/1.0-SNAPSHOT/maven-demo-1.0-SNAPSHOT.pom
 [INFO] ...
 </pre>
 
@@ -93,7 +93,7 @@ Skip les tests (en les compilant)
 [INFO] ... 
 [INFO] --- maven-compiler-plugin:3.1:testCompile (default-testCompile) @ maven-demo ---
 [INFO] Changes detected - recompiling the module!
-[INFO] Compiling 1 source file to /home/fred/boulot/maven-demo/target/test-classes
+[INFO] Compiling 1 source file to .../target/test-classes
 [INFO] 
 [INFO] --- maven-surefire-plugin:2.12.4:test (default-test) @ maven-demo ---
 [INFO] Tests are skipped.
