@@ -10,8 +10,6 @@ $ mvn clean
 [INFO] ...
 </pre>
 
-
-
 2. **compile** : compile les sources du projet.
 (utilisation du plugin _compiler_ du goal _compile_ )
 
