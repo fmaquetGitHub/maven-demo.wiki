@@ -8,7 +8,7 @@ $ mvn archetype:generate \
 -DinteractiveMode=false
 ```
 
-pour le compiler : 
+pour le "compiler" : 
 ```sh
 mvn clean install
 ```
