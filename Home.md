@@ -22,14 +22,14 @@ java -cp target/maven-demo-1.0-SNAPSHOT.jar com.norsys.main.App
 ```sh
 [INFO]
 [INFO] --- maven-clean-plugin:2.5:clean (default-clean) @ maven-demo ---
-[INFO]
+[INFO] Deleting /home/frederic/boulot/maven-demo/target
 ```
 
 * **compile** : compile les sources du projet.
 ```sh
 [INFO]
 [INFO] --- maven-compiler-plugin:3.1:compile (default-compile) @ maven-demo ---
-[INFO]
+[INFO] Compiling 1 source file to /home/frederic/boulot/maven-demo/target/classes
 ```
 * **package** : assemble le code compilé en un livrable (archives Jar, War, Ear...)
 ```sh
