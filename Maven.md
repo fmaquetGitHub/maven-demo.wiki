@@ -4,6 +4,7 @@
 $ mvn clean
 ```
 <pre>
+$ mvn clean
 [INFO] ...
 [INFO] --- <b>maven-clean-plugin:2.5:clean</b> (default-clean) @ maven-demo ---
 [INFO] Deleting .../target
