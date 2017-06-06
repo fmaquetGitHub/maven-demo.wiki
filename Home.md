@@ -1,1 +1,5 @@
-Welcome to the maven-demo wiki!
+mvn archetype:generate \
+-DgroupId=com.norsys.fr \
+-DartifactId=maven-demo \
+-DarchetypeArtifactId=maven-archetype-quickstart \
+-DinteractiveMode=false
