@@ -19,8 +19,10 @@ pour le lancer :
 java -cp target/maven-demo-1.0-SNAPSHOT.jar com.norsys.main.App
 ```
 
-* clean : supprime le repertoire target/
-* compile : compile les sources du projet
-
+* **clean** : supprime le repertoire target/ .
+* **compile** : compile les sources du projet.
+* **package** : assemble le code compilé en un livrable (archives Jar, War, Ear...)
+...
+* **install** : Installe le package en local sur la machine pour pouvoir être réutilisé comme dépendance.
 
 
