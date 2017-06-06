@@ -13,7 +13,7 @@ pour le "compiler" :
 mvn clean install
 ```
 
-* ### Liste des goals maven
+### Liste des goals maven
 
 * **clean** : supprime le repertoire target/ .
 
@@ -22,6 +22,7 @@ mvn clean install
 [INFO] --- maven-clean-plugin:2.5:clean (default-clean) @ maven-demo ---
 [INFO] Deleting /home/frederic/boulot/maven-demo/target
 ```
+Utilisation du plugin _maven-clean-plugin:2.5_ du goal _clean_
 
 * **compile** : compile les sources du projet.
 ```sh
