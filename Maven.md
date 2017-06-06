@@ -64,7 +64,7 @@ Skip les tests (sans les compiler)
 [INFO] --- <b>maven-compiler-plugin:3.1:testCompile<b> (default-testCompile) @ maven-demo ---
 [INFO] Not compiling test sources
 [INFO] 
-<pre>
+</pre>
 
 ```sh
 $ mvn package -DskipTests
