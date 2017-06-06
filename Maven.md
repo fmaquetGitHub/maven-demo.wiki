@@ -65,10 +65,10 @@ Skip les tests (sans les compiler)
 
 <pre>
 [INFO] ...
-[INFO] --- maven-compiler-plugin:3.1:testCompile (default-testCompile) @ maven-demo ---
+[INFO] --- <b>maven-compiler-plugin:3.1:testCompile</b> (default-testCompile) @ maven-demo ---
 [INFO] Not compiling test sources
 [INFO] 
-[INFO] --- maven-surefire-plugin:2.12.4:test (default-test) @ maven-demo ---
+[INFO] --- <b>maven-surefire-plugin:2.12.4:test</b> (default-test) @ maven-demo ---
 [INFO] Tests are skipped.
 [INFO] ...
 </pre>
