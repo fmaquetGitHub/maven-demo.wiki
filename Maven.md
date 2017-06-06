@@ -1,5 +1,5 @@
 
-* **clean** : supprime le repertoire target/ .
+*1.  **clean** : supprime le repertoire target/ .
 ```sh
 $ mvn clean
 ```
@@ -12,7 +12,7 @@ $ mvn clean
 
 
 
-* **compile** : compile les sources du projet.
+*2. **compile** : compile les sources du projet.
 (utilisation du plugin _compiler_ du goal _compile_ )
 
 ```sh
@@ -26,7 +26,7 @@ $ mvn compile
 </pre>
 
 
-* **package** : assemble le code compilé en un livrable (archives Jar, War, Ear...)
+*3. **package** : assemble le code compilé en un livrable (archives Jar, War, Ear...)
 ```sh
 $ mvn package
 ```
