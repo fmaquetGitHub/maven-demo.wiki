@@ -25,7 +25,7 @@ $ mvn compile
 [INFO] ...
 </pre>
 
-3.** test** : Lance les tests unitaires
+3. ** test** : Lance les tests unitaires
 ```sh
 $ mvn test
 ```
