@@ -16,7 +16,7 @@ mvn clean install
 
 http://maven-guide-fr.erwan-alliaume.com/maven-guide-fr/site/reference/lifecycle.html#lifecycle-sect-clean
 
-[INFO]
+[INFO] <br />
 [INFO] --- maven-clean-plugin:2.5:clean (default-clean) @ maven-demo ---
 [INFO] Deleting /home/frederic/boulot/maven-demo/target
 
