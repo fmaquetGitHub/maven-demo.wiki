@@ -31,10 +31,11 @@ $ mvn compile
 $ mvn package
 ```
 <pre>
-[INFO] ...
+<small>[INFO] ...
 [INFO] --- <b>maven-jar-plugin:2.4:jar</b> (default-jar) @ maven-demo ---
 [INFO] Building jar: /home/frederic/boulot/maven-demo/target/maven-demo-1.0-SNAPSHOT.jar
 [INFO] ...
+</small>
 </pre>
 
 * **install** : Installe le package en local (dans le m2) sur la machine pour pouvoir être réutilisé comme dépendance.
