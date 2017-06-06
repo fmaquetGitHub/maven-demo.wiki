@@ -13,6 +13,7 @@ pour le "compiler" :
 mvn clean install
 ```
 
+* ### Liste des goals maven
 
 * **clean** : supprime le repertoire target/ .
 
