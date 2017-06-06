@@ -60,10 +60,10 @@ $ mvn package -Dmaven.test.skip=true
 Skip les tests (sans les compiler)
 
 <pre>
-[INFO] 
-[INFO] --- <b>maven-compiler-plugin:3.1:testCompile<b> (default-testCompile) @ maven-demo ---
+[INFO] ... 
+[INFO] --- <b>maven-compiler-plugin:3.1:testCompile</b> (default-testCompile) @ maven-demo ---
 [INFO] Not compiling test sources
-[INFO] 
+[INFO] ...
 </pre>
 
 ```sh
@@ -71,3 +71,10 @@ $ mvn package -DskipTests
 ```
 Skip les tests (en les compilant)
 
+<pre>
+[INFO] ...
+[INFO] --- <b<maven-compiler-plugin:3.1:testCompile</b> (default-testCompile) @ maven-demo ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 1 source file to /home/fred/boulot/maven-demo/target/test-classes
+[INFO] ...
+</pre>
