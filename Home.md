@@ -39,7 +39,7 @@ java -cp target/maven-demo-1.0-SNAPSHOT.jar com.norsys.main.App
 [INFO]
 ```
 
-* **install** : Installe le package en local sur la machine pour pouvoir être réutilisé comme dépendance.
+* **install** : Installe le package en local (dans le m2) sur la machine pour pouvoir être réutilisé comme dépendance.
 ```sh
 [INFO] --- maven-install-plugin:2.4:install (default-install) @ maven-demo ---
 [INFO] Installing /home/frederic/boulot/maven-demo/target/maven-demo-1.0-SNAPSHOT.jar to /home/frederic/.m2/repository/com/norsys/main/maven-demo/1.0-SNAPSHOT/maven-demo-1.0-SNAPSHOT.jar
