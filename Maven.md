@@ -1,11 +1,9 @@
 
 1.  **clean** : supprime le repertoire target/ .
-```sh
-$ mvn clean
-```
+
 <pre>
 $ mvn clean
-[INFO] ...
+...
 [INFO] --- <b>maven-clean-plugin:2.5:clean</b> (default-clean) @ maven-demo ---
 [INFO] Deleting .../target
 [INFO] ...
@@ -14,21 +12,18 @@ $ mvn clean
 2. **compile** : compile les sources du projet.
 (utilisation du plugin _compiler_ du goal _compile_ )
 
-```sh
-$ mvn compile
-```
 <pre>
-[INFO] ...
+$ mvn compile
+...
 [INFO] --- <b>maven-compiler-plugin:3.1:compile</b> (default-compile) @ maven-demo ---
 [INFO] Compiling 1 source file to .../target/classes
 [INFO] ...
 </pre>
 
 3. **test** : Lance les tests unitaires
-```sh
-$ mvn test
-```
 <pre>
+$ mvn test
+...
 [INFO] --- <b>maven-compiler-plugin:3.1:testCompile</b> (default-testCompile) @ maven-demo ---
 [INFO] Changes detected - recompiling the module!
 [INFO] Compiling 1 source file to ..../target/test-classes
@@ -40,23 +35,18 @@ $ mvn test
 
 
 4. **package** : assemble le code compilé en un livrable (archives Jar, War, Ear...)
-```sh
-$ mvn package
-```
 <pre>
-<small>[INFO] ...
+$ mvn package
+...
 [INFO] --- <b>maven-jar-plugin:2.4:jar</b> (default-jar) @ maven-demo ---
 [INFO] Building jar: .../target/maven-demo-1.0-SNAPSHOT.jar
 [INFO] ...
-</small>
 </pre>
 
 5. **install** : Installe le package en local (dans le m2) sur la machine pour pouvoir être réutilisé comme dépendance.
-```sh
-$ mvn install
-```
 <pre>
-[INFO] ...
+$ mvn install
+...
 [INFO] --- <b>maven-install-plugin:2.4:install</b> (default-install) @ maven-demo ---
 [INFO] Installing .../target/maven-demo-1.0-SNAPSHOT.jar to .../.m2/repository/com/norsys/main/maven-demo/1.0-SNAPSHOT/maven-demo-1.0-SNAPSHOT.jar
 [INFO] Installing .../maven-demo/pom.xml to .../.m2/repository/com/norsys/main/maven-demo/1.0-SNAPSHOT/maven-demo-1.0-SNAPSHOT.pom
