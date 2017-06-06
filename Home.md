@@ -18,3 +18,9 @@ pour le lancer :
 ```sh
 java -cp target/maven-demo-1.0-SNAPSHOT.jar com.norsys.main.App
 ```
+
+* clean : supprime le repertoire target/
+* compile : compile les sources du projet
+
+
+
