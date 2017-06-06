@@ -52,7 +52,7 @@ $ mvn install
 
 
 
-### Test
+### Test : skip compile & skip tests
 
 ```sh
 $ mvn package -Dmaven.test.skip=true
@@ -69,6 +69,8 @@ Skip les tests (sans les compiler)
 [INFO] ...
 </pre>
 
+
+### Test : compile & skip tests
 ```sh
 $ mvn package -DskipTests
 ```
