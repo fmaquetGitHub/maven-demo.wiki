@@ -68,6 +68,6 @@ Skip les tests (sans les compiler)
 
 ```sh
 $ mvn package -DskipTests
- ```
+```
 Skip les tests (en les compilant)
 
