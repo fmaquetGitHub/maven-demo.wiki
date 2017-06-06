@@ -12,10 +12,7 @@ pour le "compiler" :
 ```sh
 mvn clean install
 ```
-pour le lancer : 
-```sh
-java -cp target/maven-demo-1.0-SNAPSHOT.jar com.norsys.main.App
-```
+
 
 * **clean** : supprime le repertoire target/ .
 
@@ -44,4 +41,10 @@ java -cp target/maven-demo-1.0-SNAPSHOT.jar com.norsys.main.App
 [INFO] --- maven-install-plugin:2.4:install (default-install) @ maven-demo ---
 [INFO] Installing /home/frederic/boulot/maven-demo/target/maven-demo-1.0-SNAPSHOT.jar to /home/frederic/.m2/repository/com/norsys/main/maven-demo/1.0-SNAPSHOT/maven-demo-1.0-SNAPSHOT.jar
 [INFO] Installing /home/frederic/boulot/maven-demo/pom.xml to /home/frederic/.m2/repository/com/norsys/main/maven-demo/1.0-SNAPSHOT/maven-demo-1.0-SNAPSHOT.pom
+```
+
+
+pour le lancer : 
+```sh
+java -cp target/maven-demo-1.0-SNAPSHOT.jar com.norsys.main.App
 ```
