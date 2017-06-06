@@ -15,6 +15,7 @@ mvn clean install
 
 
 * **clean** : supprime le repertoire target/ .
+
 http://maven-guide-fr.erwan-alliaume.com/maven-guide-fr/site/reference/lifecycle.html#lifecycle-sect-clean
 ```sh
 [INFO]
