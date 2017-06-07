@@ -9,7 +9,7 @@ $ mvn clean
 [INFO] ...
 </pre>
 
-2. **compile** : compile les sources du projet.
+2. **compile** : Compile les sources du projet.
 (utilisation du plugin _compiler_ du goal _compile_ )
 
 <pre>
@@ -34,7 +34,7 @@ $ mvn test
 
 
 
-4. **package** : assemble le code compilé en un livrable (archives Jar, War, Ear...)
+4. **package** : Package le code compilé dans un format distribuable tel que JAR, WAR ou EAR
 <pre>
 $ mvn package
 ...
@@ -43,7 +43,7 @@ $ mvn package
 [INFO] ...
 </pre>
 
-5. **install** : Installe le package en local (dans le m2) sur la machine pour pouvoir être réutilisé comme dépendance.
+5. **install** : Installe le package dans le dépôt local, celui-ci pourra ainsi être utilisé comme dépendance par d'autres projets locaux.
 <pre>
 $ mvn install
 ...
