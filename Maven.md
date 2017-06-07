@@ -1,3 +1,16 @@
+Le cycle de vie par défaut définit les étapes suivantes :
+* validate : Valide que le projet est correctement défini
+* compile : Compile les sources
+* test : Lance les tests unitaires
+* package : Prépare la distribution du projet. (archives Jar, War, Ear...)
+* integration-test : Lance les tests d'intégration
+* verify : Lance des tests de validation du package créé.
+* install : Installe le package en local sur la machine pour pouvoir être réutilisé comme dépendance.
+* deploy : Déploie le package sur un serveur pour qu'il puisse être réutilisé par tout le monde.
+
+
+
+
 
 1.  **clean** : supprime le repertoire target/ .
 
